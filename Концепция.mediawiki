@@ -1,4 +1,4 @@
-<img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/f74bd689-f200-461e-8b35-1ce27466a705" />
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/f74bd689-f200-461e-8b35-1ce27466a705" />
 
 Товар/услуга - то, что продает фирма, эксплуатирующая экземпляр Эрмия.
 Лид - сведения о натуральном человеке, подготовленном к совершению сделки.
